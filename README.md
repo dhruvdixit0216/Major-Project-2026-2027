@@ -1,4 +1,4 @@
-#E-Commerce Customer Lifetime Value & Segmentation
+# E-Commerce Customer Lifetime Value & Segmentation
 ## Features
 - Customer metrics and filters for region, segment, and minimum order frequency
 - 90-day Customer Lifetime Value regression using Random Forest
